@@ -103,9 +103,9 @@ export default function Home() {
               Kerala's #1 Welding Equipment Dealer
             </div>
             <h1 className="hero-title">
-              Professional
-              <span className="highlight">Welding Solutions</span>
-              in Ernakulam
+              Authorized
+              <span className="highlight">Welding Equipment</span>
+              Distributor in Kerala
             </h1>
             <p className="hero-subtitle">
               Authorized dealer of SaiWeld welding machines, power tools, industrial V-belts, 
