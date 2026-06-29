@@ -76,11 +76,11 @@ export default function Contact() {
                   </div>
                 </div>
 
-                <a href="mailto:esssquare@gmail.com" className="contact-card" id="contact-email-link">
+                <a href="mailto:esssquare@esssquare.com" className="contact-card" id="contact-email-link">
                   <div className="contact-card-icon">✉️</div>
                   <div className="contact-card-text">
                     <span className="contact-card-label">Email Address</span>
-                    <span className="contact-card-value">esssquare@gmail.com</span>
+                    <span className="contact-card-value">esssquare@esssquare.com</span>
                   </div>
                 </a>
               </div>
@@ -89,11 +89,11 @@ export default function Contact() {
                 <h4>🕐 Business Hours</h4>
                 <div className="hours-row">
                   <strong>Monday – Friday</strong>
-                  <span>9:00 AM – 6:00 PM</span>
+                  <span>9:30 AM – 6:00 PM</span>
                 </div>
                 <div className="hours-row">
                   <strong>Saturday</strong>
-                  <span>9:00 AM – 5:00 PM</span>
+                  <span>9:30 AM – 5:00 PM</span>
                 </div>
                 <div className="hours-row">
                   <strong>Sunday</strong>

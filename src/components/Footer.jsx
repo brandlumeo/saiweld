@@ -66,11 +66,11 @@ export default function Footer() {
           </div>
           <div className="footer-contact-item">
             <div className="footer-contact-icon">✉️</div>
-            <span>esssquare@gmail.com</span>
+            <span>esssquare@esssquare.com</span>
           </div>
           <div className="footer-contact-item">
             <div className="footer-contact-icon">🕐</div>
-            <span>Mon–Sat: 9:00 AM – 6:00 PM</span>
+            <span>Mon–Sat: 9:30 AM – 6:00 PM</span>
           </div>
         </div>
       </div>
